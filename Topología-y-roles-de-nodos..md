@@ -25,6 +25,6 @@ Dentro de Aleph un nodo puede tomar roles, estos son:
 
 Típicamente Aleph tiene una configuración parecida a:
 
-![topologia](https://i.ibb.co/kDwTKBS/Topologia.png)
+![topologia](https://i.ibb.co/6bSpT1Y/Topologia2.png)
 
 Y esta es exactamente la configuración presentada en topo.txt
